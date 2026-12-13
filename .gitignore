@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/
+model_cache/
+data/*.xlsx
+data/source_metadata.csv
+*.ckpt
+*.safetensors
+*.joblib
+.DS_Store
+.idea/
+.vscode/

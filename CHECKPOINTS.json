@@ -1,0 +1,47 @@
+{
+  "tabicl": {
+    "repo": "jingang/TabICL",
+    "revision": "4dcd344ece2c00be9e831fdd35bed57b5ad83e19",
+    "file": "tabicl-regressor-v2-20260212.ckpt",
+    "local": "TabICL/tabicl-regressor-v2-20260212.ckpt",
+    "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+    "size": 114324594,
+    "license": "bsd-3-clause",
+    "url": "https://huggingface.co/jingang/TabICL/resolve/4dcd344ece2c00be9e831fdd35bed57b5ad83e19/tabicl-regressor-v2-20260212.ckpt"
+  },
+  "exaone": {
+    "repo": "LG-AI-Research/EXAONE-Tabular",
+    "revision": "093ad1c2613e1e95d26df8610451d2e02ed53cbe",
+    "file": "exaone-tabular-regressor-v1_default.safetensors",
+    "local": "EXAONE-Tabular/exaone-tabular-regressor-v1_default.safetensors",
+    "sha256": "24891e14e649c6509f07ee62b5583e06544b68eaf9a9195ee58777eb9cf6fa0d",
+    "size": 84502160,
+    "license": "other",
+    "url": "https://huggingface.co/LG-AI-Research/EXAONE-Tabular/resolve/093ad1c2613e1e95d26df8610451d2e02ed53cbe/exaone-tabular-regressor-v1_default.safetensors"
+  },
+  "xiaomi": {
+    "repo": "occams/Xiaomi-TabLDM",
+    "revision": "b8364615b202cd823833395ec12c644d85895089",
+    "file": "checkpoints/reg_default.ckpt",
+    "local": "Xiaomi-TabLDM/reg_default.ckpt",
+    "sha256": "49ab2189c4d3240a2703863686dbc9268e016fd406a30eee0575628b1f390232",
+    "size": 569137336,
+    "license": null,
+    "url": "https://huggingface.co/occams/Xiaomi-TabLDM/resolve/b8364615b202cd823833395ec12c644d85895089/checkpoints/reg_default.ckpt"
+  },
+  "mitra": {
+    "repo": "autogluon/mitra-regressor-2",
+    "revision": "246c7d310fff04296a2388df5f448e3ffe809283",
+    "file": "model.safetensors",
+    "local": "mitra-regressor-2/model.safetensors",
+    "sha256": "8c90b8f281a793f9feb19f8fc3c5529c58ac844dd7ffc690a0fdbb96fae0967c",
+    "size": 306776952,
+    "license": "apache-2.0",
+    "config": {
+      "file": "config.json",
+      "sha256": "f760c38c8884757f6141c1fd2e841e93a470be052dc5a4b489790097a002f0e6",
+      "size": 84
+    },
+    "url": "https://huggingface.co/autogluon/mitra-regressor-2/resolve/246c7d310fff04296a2388df5f448e3ffe809283/model.safetensors"
+  }
+}

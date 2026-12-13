@@ -1,0 +1,12 @@
+{
+  "dataset_name": "",
+  "citation_or_doi": "",
+  "quantity_unit": "kg/m3",
+  "strength_unit": "MPa",
+  "curing_age_days": 28,
+  "strength_basis": "",
+  "training_strength_basis": "",
+  "training_basis_reference": "",
+  "provenance_note": "",
+  "used_for_training_or_tuning": false
+}

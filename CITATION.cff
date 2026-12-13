@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Xiaomi-CRG: code for group-aware gated residual adaptation of a frozen tabular foundation model"
+type: software
+license: MIT
+authors:
+  - family-names: Mardani
+    given-names: Ali
+    affiliation: "Bursa Uludag University"
+  - family-names: Ünverdi
+    given-names: Murteda
+    affiliation: "Bursa Uludag University"
+  - family-names: Turkmen
+    given-names: Hamidullah
+    affiliation: "Istanbul Gelisim University"
+  - family-names: Burukanli
+    given-names: Mehmet
+    affiliation: "Bitlis Eren University"
+  - family-names: Sermet
+    given-names: Fethi
+    affiliation: "Igdir University"
+  - family-names: Pacal
+    given-names: Ishak
+    affiliation: "Igdir University"
+    orcid: "https://orcid.org/0000-0001-6670-2169"
+preferred-citation:
+  type: article
+  title: "Group-Aware Gated Residual Adaptation of a Frozen Tabular Foundation Model for Concrete Compressive Strength Prediction"
+  authors:
+    - family-names: Mardani
+      given-names: Ali
+    - family-names: Ünverdi
+      given-names: Murteda
+    - family-names: Turkmen
+      given-names: Hamidullah
+    - family-names: Burukanli
+      given-names: Mehmet
+    - family-names: Sermet
+      given-names: Fethi
+    - family-names: Pacal
+      given-names: Ishak
+  journal: "Scientific Reports"
+  year: 2026
